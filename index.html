@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
   <!-- Shared profile styles -->
-  <link rel="stylesheet" href="site.css?v=20261009c"/>
+  <link rel="stylesheet" href="site.css?v=20261130a"/>
 
   <!-- Helps Google show a proper profile card for searches of your name -->
   <script type="application/ld+json">
@@ -37,6 +37,8 @@
     ]
   }
   </script>
+  <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 
@@ -48,6 +50,7 @@
     <div class="nav-links">
       <a href="#about" data-page="about">About</a>
       <a href="#research" data-page="research">Research</a>
+      <a href="#projects" data-page="projects">Projects</a>
       <a href="#publications" data-page="publications">Publications</a>
       <a href="Raphael_Anaadumba_Resume.pdf" target="_blank" rel="noopener">CV</a>
       <a href="research-graph-explorer.html">Research Graph</a>
@@ -83,8 +86,10 @@
 
       <!-- Main column -->
       <div>
-        <p class="eyebrow">Relational learning · Clinical audio · Environmental health</p>
-        <p class="lead">I build graph-based models and test what they add beyond the underlying features.</p>
+        <p class="eyebrow">Computer science · Machine learning</p>
+        <h1>Graph Learning, Representation Learning &amp; Health AI</h1>
+        <p class="lead">I develop machine learning methods for structured, multimodal and limited-label data, and investigate when relational information improves prediction.</p>
+        <div class="hero-meta">PhD candidate · UMass Lowell <span aria-hidden="true">·</span> Expected May 2027</div>
 
         <div class="bio">
           <p>I am a PhD candidate in Computer Science at <a href="https://www.uml.edu/sciences/computer-science/" target="_blank" rel="noopener">UMass Lowell</a>, advised by Prof. <a href="https://www.uml.edu/sciences/computer-science/people/alam-mohammad-arif-ul.aspx" target="_blank" rel="noopener">Mohammad Arif Ul Alam</a> in the CUBICS Lab and supported by NSF Award #2230180. I expect to complete my PhD in May 2027. I study disease classification from speech and respiratory sounds, and lead-contamination risk from housing, Census, and water-testing records.</p>
@@ -94,25 +99,40 @@
         <div class="callout">
           <p><strong>Seeking applied research roles and postdoctoral opportunities for summer 2027.</strong> Interested in clinical signal modeling, graph learning, and reliable health AI.</p>
           <div class="actions">
-            <a href="#research">Research findings →</a>
-            <a href="Raphael_Anaadumba_Resume.pdf" target="_blank" rel="noopener">View CV ↗</a>
+            <a class="primary-link" href="#research">View research →</a>
+            <a class="secondary-link" href="Raphael_Anaadumba_Resume.pdf" target="_blank" rel="noopener">Download CV ↗</a>
             <a href="mailto:raphael_anaadumba@student.uml.edu?subject=Research%20opportunity">Get in touch →</a>
           </div>
         </div>
 
-        <div class="subhead">Research</div>
-        <ul class="focus">
-          <li><b>Environmental health AI</b><span>Spatial graph attention networks that estimate lead-contamination risk from public housing, demographic, and infrastructure data, so cities can target testing where physical sampling is limited.</span></li>
-          <li><b>Clinical audio</b><span>Graph-based models over speech and lung sounds for non-invasive screening: dementia detection from conversational speech (AST + GAT) and respiratory disease classification (GCN).</span></li>
-          <li><b>Current work: learning with few labels</b><span>Self-supervised pretraining, graph-conditioned diffusion models that generate synthetic training records, and transfer across cities.</span></li>
-        </ul>
-
-        <div class="subhead">Research Graph</div>
-        <div class="bio">
-          <p>An interactive knowledge graph of my papers, methods, and datasets, with retrieval-augmented question answering over the corpus. <a href="research-graph-explorer.html">Explore it →</a></p>
-        </div>
       </div>
     </div>
+    <section class="home-section" aria-labelledby="selected-research-title">
+      <div class="section-heading"><h2 id="selected-research-title">Selected research</h2><a href="#research">All research →</a></div>
+      <div class="portfolio-grid"><article class="portfolio-card"><div class="card-art spatial"><svg viewBox="0 0 280 116" aria-hidden="true" focusable="false"><path d="M18 22H262M18 58H262M18 94H262M55 8V110M111 8V110M167 8V110M223 8V110" stroke="#d5e6e3" stroke-width="4"/><g stroke="#287b83" stroke-width="1.5" fill="none"><path d="M30 28L84 47L141 24L200 65L248 30M84 47L64 91L142 92L200 65L245 92M141 24L142 92"/></g><g fill="#287b83" stroke="white" stroke-width="2"><circle cx="30" cy="28" r="7"/><circle cx="84" cy="47" r="7"/><circle cx="141" cy="24" r="7"/><circle cx="200" cy="65" r="7"/><circle cx="248" cy="30" r="7"/><circle cx="64" cy="91" r="7"/><circle cx="142" cy="92" r="7"/><circle cx="245" cy="92" r="7"/></g></svg></div><div class="card-content"><p class="eyebrow">Environmental AI</p><h3>Spatial Graph Learning</h3><p>Lead-risk prediction, sparse labels and cross-city transfer.</p><p class="card-venue">AAAI · Scientific Reports · Frontiers</p><a href="#research">Explore research →</a></div></article>
+<article class="portfolio-card"><div class="card-art audio"><svg viewBox="0 0 280 116" aria-hidden="true" focusable="false"><g stroke="#7865a5" stroke-width="1.7"><path d="M12.0 28.0V36.0"/><path d="M15.4 23.3V40.7"/><path d="M18.8 24.5V39.5"/><path d="M22.2 10.8V53.2"/><path d="M25.6 9.6V54.4"/><path d="M29.0 24.7V39.3"/><path d="M32.4 16.6V47.4"/><path d="M35.8 17.0V47.0"/><path d="M39.2 25.9V38.1"/><path d="M42.6 26.7V37.3"/><path d="M46.0 17.5V46.5"/><path d="M49.4 14.0V50.0"/><path d="M52.8 26.5V37.5"/><path d="M56.2 12.5V51.5"/><path d="M59.6 9.5V54.5"/><path d="M63.0 21.4V42.6"/><path d="M66.4 24.9V39.1"/><path d="M69.8 27.9V36.1"/><path d="M73.2 22.0V42.0"/><path d="M76.6 27.8V36.2"/><path d="M80.0 13.0V51.0"/><path d="M83.4 7.8V56.2"/><path d="M86.8 20.1V43.9"/><path d="M90.2 19.9V44.1"/><path d="M93.6 17.2V46.8"/><path d="M97.0 25.4V38.6"/><path d="M100.4 27.6V36.4"/><path d="M103.8 18.5V45.5"/><path d="M107.2 12.1V51.9"/><path d="M110.6 21.8V42.2"/><path d="M114.0 16.3V47.7"/><path d="M117.4 9.4V54.6"/><path d="M120.8 18.7V45.3"/><path d="M124.2 26.7V37.3"/><path d="M127.6 27.7V36.3"/><path d="M131.0 20.9V43.1"/><path d="M134.4 24.8V39.2"/><path d="M137.8 16.0V48.0"/><path d="M141.2 7.1V56.9"/><path d="M144.6 16.0V48.0"/><path d="M148.0 23.6V40.4"/><path d="M151.4 18.0V46.0"/><path d="M154.8 25.0V39.0"/><path d="M158.2 27.4V36.6"/><path d="M161.6 20.1V43.9"/><path d="M165.0 11.1V52.9"/><path d="M168.4 17.4V46.6"/><path d="M171.8 20.7V43.3"/><path d="M175.2 10.2V53.8"/><path d="M178.6 16.6V47.4"/><path d="M182.0 27.6V36.4"/><path d="M185.4 27.7V36.3"/><path d="M188.8 20.2V43.8"/><path d="M192.2 21.5V42.5"/><path d="M195.6 19.8V44.2"/><path d="M199.0 7.5V56.5"/><path d="M202.4 12.6V51.4"/><path d="M205.8 27.4V36.6"/><path d="M209.2 19.4V44.6"/><path d="M212.6 24.8V39.2"/><path d="M216.0 26.4V37.6"/><path d="M219.4 22.2V41.8"/><path d="M222.8 11.1V52.9"/><path d="M226.2 13.6V50.4"/><path d="M229.6 25.5V38.5"/><path d="M233.0 12.1V51.9"/><path d="M236.4 15.2V48.8"/><path d="M239.8 26.0V38.0"/><path d="M243.2 27.7V36.3"/><path d="M246.6 19.9V44.1"/><path d="M250.0 18.6V45.4"/><path d="M253.4 24.1V39.9"/><path d="M256.8 9.2V54.8"/><path d="M260.2 10.0V54.0"/><path d="M263.6 24.7V39.3"/><path d="M267.0 21.2V42.8"/></g><g fill="#a99bcf"><rect x="20" y="59" width="30" height="8" rx="2"/><rect x="73" y="59" width="30" height="8" rx="2"/><rect x="126" y="59" width="30" height="8" rx="2"/><rect x="179" y="59" width="30" height="8" rx="2"/><rect x="232" y="59" width="30" height="8" rx="2"/></g><path d="M35 91H247M35 91Q114 40 194 91M88 91Q167 48 247 91" fill="none" stroke="#7865a5" stroke-width="1.5"/><g fill="#7865a5" stroke="white" stroke-width="2"><circle cx="35" cy="91" r="8"/><circle cx="88" cy="91" r="8"/><circle cx="141" cy="91" r="8"/><circle cx="194" cy="91" r="8"/><circle cx="247" cy="91" r="8"/></g></svg></div><div class="card-content"><p class="eyebrow">Clinical AI</p><h3>Speech & Physiological Signals</h3><p>Dementia and respiratory sound classification using graph-augmented representations.</p><p class="card-venue">ICASSP · CHASE</p><a href="#research">Explore research →</a></div></article>
+<article class="portfolio-card"><div class="card-art privacy"><svg viewBox="0 0 280 116" aria-hidden="true" focusable="false"><rect x="12" y="39" width="61" height="38" rx="6" fill="#d6e5ed"/><rect x="99" y="32" width="78" height="52" rx="6" fill="#496e86"/><rect x="205" y="11" width="64" height="38" rx="6" fill="#e9d7d4"/><rect x="205" y="68" width="64" height="38" rx="6" fill="#d6e8df"/><path d="M73 58H99M177 58H190V30H205M190 58V87H205" stroke="#496e86" stroke-width="1.6" fill="none"/><g font-family="IBM Plex Sans, sans-serif" font-size="11" text-anchor="middle"><text x="42" y="62" fill="#29495b">Speech</text><text x="138" y="54" fill="white">Private</text><text x="138" y="68" fill="white">encoder</text><text x="237" y="27" fill="#825349">Identity</text><text x="237" y="39" fill="#825349">suppressed</text><text x="237" y="84" fill="#326b56">Health</text><text x="237" y="96" fill="#326b56">features</text></g></svg></div><div class="card-content"><p class="eyebrow">Trustworthy AI</p><h3>Privacy-Preserving ML</h3><p>Adversarial representation learning for privacy and utility in clinical speech.</p><p class="card-venue">Interspeech research · preprint</p><a href="https://arxiv.org/abs/2607.17098" target="_blank" rel="noopener">Explore research →</a></div></article>
+<article class="portfolio-card"><div class="card-art scarce"><svg viewBox="0 0 280 116" aria-hidden="true" focusable="false"><path d="M26 30L86 44L140 20L158 67L225 32L252 86L158 67L111 102L62 91L26 30M86 44L62 91M86 44L158 67M140 20L225 32M111 102L252 86" fill="none" stroke="#baaa85" stroke-width="1.5"/><g stroke="white" stroke-width="2"><circle cx="26" cy="30" r="7" fill="#bcad8b"/><circle cx="86" cy="44" r="7" fill="#bcad8b"/><circle cx="140" cy="20" r="7" fill="#bcad8b"/><circle cx="158" cy="67" r="10" fill="#2a7b88"/><circle cx="225" cy="32" r="7" fill="#2a7b88"/><circle cx="252" cy="86" r="7" fill="#2a7b88"/><circle cx="111" cy="102" r="7" fill="#2a7b88"/><circle cx="62" cy="91" r="7" fill="#2a7b88"/></g></svg></div><div class="card-content"><p class="eyebrow">Machine learning methods</p><h3>Learning with Limited Labels</h3><p>Self-supervised graph learning and ongoing research on synthetic data.</p><p class="card-venue">Published & ongoing research</p><a href="#research">Explore research →</a></div></article></div>
+    </section>
+    <section class="home-section" aria-labelledby="projects-title">
+      <div class="section-heading"><h2 id="projects-title">Technical projects</h2><a href="#projects">Projects →</a></div>
+      <div class="explorer-feature">
+        <div class="explorer-art" aria-hidden="true"><svg viewBox="0 0 280 160"><g stroke="#51627b" stroke-width="1.3" fill="none"><path d="M34 78L103 29L147 77L240 34L245 126L147 77L95 131L34 78M103 29L240 34M95 131L245 126"/></g><circle cx="34" cy="78" r="22" fill="#101a2c" stroke="#00d4aa"/><text x="34" y="81" fill="#00d4aa" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="9">Flint</text><circle cx="103" cy="29" r="22" fill="#101a2c" stroke="#00d4aa"/><text x="103" y="32" fill="#00d4aa" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="9">Chicago</text><circle cx="147" cy="77" r="22" fill="#101a2c" stroke="#f59e0b"/><text x="147" y="80" fill="#f59e0b" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="9">Graph ML</text><circle cx="95" cy="131" r="22" fill="#101a2c" stroke="#f59e0b"/><text x="95" y="134" fill="#f59e0b" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="9">SSL</text><circle cx="240" cy="34" r="22" fill="#101a2c" stroke="#a78bfa"/><text x="240" y="37" fill="#a78bfa" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="9">Speech</text><circle cx="245" cy="126" r="22" fill="#101a2c" stroke="#a78bfa"/><text x="245" y="129" fill="#a78bfa" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="9">Lungs</text></svg></div>
+        <div><p class="eyebrow">Interactive research explorer</p><h3>Explore the connections behind my research.</h3><p>Browse papers, methods and datasets in an interactive graph. Ask questions and inspect the evidence behind the answers.</p><a class="primary-link" href="research-graph-explorer.html">Launch Research Explorer ↗</a></div>
+      </div>
+    </section>
+    <section class="home-section" aria-labelledby="featured-pubs-title">
+      <div class="section-heading"><h2 id="featured-pubs-title">Selected publications</h2><a href="#publications">All selected papers →</a></div>
+      <div class="featured-pubs">
+        <article><span>Scientific Reports · 2026</span><a href="https://doi.org/10.1038/s41598-026-52965-y" target="_blank" rel="noopener">Self-Supervised Graph Attention Networks for Community-Engaged Lead Contamination Risk Assessment</a></article>
+        <article><span>ICASSP · 2026</span><a href="https://doi.org/10.1109/ICASSP55912.2026.11464316" target="_blank" rel="noopener">Modeling Inter-Segment Relationships in Speech for Dementia Detection</a></article>
+        <article><span>AAAI / IAAI · 2026</span><a href="https://doi.org/10.1609/aaai.v40i47.41455" target="_blank" rel="noopener">Spatial Graph Attention Network Modeling for Neighborhood-Scale Lead Contamination Risk Prediction</a></article>
+      </div>
+    </section>
+    <section class="home-section" aria-labelledby="expertise-title">
+      <div class="section-heading"><h2 id="expertise-title">Technical expertise</h2></div>
+      <div class="expertise-grid"><div><h3>Machine learning</h3><p>GNNs, GAT, GCN, transformers, self-supervised learning, adversarial representation learning</p></div><div><h3>Data &amp; evaluation</h3><p>Geospatial ML, audio and physiological signals, cross-validation, ablation studies, transfer evaluation</p></div><div><h3>Engineering</h3><p>Python, PyTorch, PyTorch Geometric, GPU experimentation, backend services and REST APIs</p></div></div>
+    </section>
 
     <!-- News -->
     <h2 class="section-title">News</h2>
@@ -199,6 +219,16 @@
       <div class="actions"><a href="https://doi.org/10.1038/s41598-026-52965-y" target="_blank" rel="noopener">Self-supervised graph study ↗</a><a href="research-graph-explorer.html">Explore the papers →</a></div>
     </article>
     <div class="callout"><p><strong>Research opportunities from summer 2027.</strong> I am interested in bringing these questions to clinical signal modeling and applied health research.</p><div class="actions"><a href="mailto:raphael_anaadumba@student.uml.edu?subject=Research%20opportunity">Discuss a research opportunity →</a></div></div>
+  </div>
+</section>
+
+<section class="page" id="page-projects" aria-label="Technical projects">
+  <span id="projects"></span>
+  <div class="container research-container">
+    <h1>Technical projects</h1>
+    <p class="page-intro">Interactive implementations and technical work, separate from my publication list.</p>
+    <article class="research-study"><div class="study-meta">Interactive web application</div><h2>Research Graph Explorer</h2><p>A graph of my published research, connecting methods and datasets with section-level evidence and question answering.</p><p class="study-note">D3.js · graph visualization · evidence retrieval · web APIs</p><div class="actions"><a class="primary-link" href="research-graph-explorer.html">Launch explorer ↗</a><a href="https://github.com/raphaelana" target="_blank" rel="noopener">GitHub profile ↗</a></div></article>
+    <p class="study-note">Additional independent projects will be listed when ready to demonstrate.</p>
   </div>
 </section>
 
@@ -347,9 +377,9 @@
 </main>
 
 <footer class="footer">
-  © 2026 Raphael Anaadumba · University of Massachusetts Lowell · Updated October 2026
+  © 2026 Raphael Anaadumba · University of Massachusetts Lowell · Updated November 2026<br/><small>Privacy: this site uses Vercel Web Analytics when enabled, for aggregate traffic measurement without third-party cookies.</small>
 </footer>
 
-<script src="site.js?v=20261009" defer></script>
+<script src="site.js?v=20261130a" defer></script>
 </body>
 </html>
